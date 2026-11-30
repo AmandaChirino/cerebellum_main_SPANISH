@@ -1,0 +1,8 @@
+numpy>=1.23
+pygame>=2.6,<3
+sounddevice>=0.5,<1
+
+# Speech-to-text transcription of recordings (pulls in PyTorch; large download)
+whisperx>=3.4
+# Newer onnxruntime builds crash (segfault) under Anaconda-based Pythons on Windows
+onnxruntime==1.19.2

@@ -1,0 +1,18 @@
+Paste the participant folders in THIS folder.
+
+Copy them whole from the computer that recorded them (results/USPIL_05/ and so on),
+and keep their names exactly as they are. Do not rename them.
+
+After pasting, this folder should look like:
+
+    recordings/
+      PASTE_PARTICIPANT_FOLDERS_HERE.txt     <- this file, leave it here
+      USPIL_05/
+        USPIL_05_VF_results_2026_12_01.csv
+        audio/
+          USPIL_05_S1_practice_1_COUNTRY.wav
+          ...
+      USPIL_06/
+      USPIL_06_v02/
+
+Then go back one folder and run:  python transcribe_here.py

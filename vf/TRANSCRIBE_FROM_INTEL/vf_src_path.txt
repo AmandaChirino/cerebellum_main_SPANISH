@@ -1,0 +1,5 @@
+# Full path to the task's src/ folder on the computer where you transcribe.
+# This is the folder that holds core/ and utils/.
+# Edit the line below if you move or rename the task folder.
+
+/Users/amandachirino/Desktop/cerebellum_main/vf/src

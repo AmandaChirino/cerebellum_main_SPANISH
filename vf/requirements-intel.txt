@@ -1,0 +1,14 @@
+# Verbal Fluency - Mac Intel (macOS x86_64, Python 3.12).
+#
+# No transcription on this computer: WhisperX needs torch >= 2.5.1 and PyTorch
+# publishes no macOS Intel build after 2.2.2. The task detects that WhisperX is
+# missing and skips transcription on its own, with no code change.
+# Transcribe the .wav files later on the Apple Silicon Mac: see TRANSCRIBE_FROM_INTEL/.
+#
+# Fresh conda environment:
+#   conda create -n vf-intel python=3.12
+#   conda activate vf-intel
+#   python -m pip install -r requirements-intel.txt
+numpy>=2,<3
+pygame>=2.6,<3
+sounddevice>=0.5,<1
